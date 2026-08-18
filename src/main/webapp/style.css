@@ -1,0 +1,338 @@
+
+/* ===== Main Page ===== */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f6ff;
+    margin: 0;
+    padding: 30px;
+    color: #222;
+}
+
+
+/* ===== Main Container ===== */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ===== Home Page ===== */
+/* Front page-এর white block বাদ দেওয়ার জন্য */
+
+.container:has(.home) {
+    max-width: none;
+    margin: 0;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.home {
+    text-align: center;
+    padding: 55px 40px;
+}
+
+.home h1 {
+    font-size: 42px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.welcome {
+    font-size: 21px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #444;
+}
+
+
+/* ===== Quiz Heading ===== */
+
+.container h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+
+/* ===== Quiz Card ===== */
+
+.quiz-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+
+/* ===== Question Number ===== */
+
+.progress-text {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #4a6cf7;
+}
+
+
+/* ===== Progress Bar ===== */
+
+.progress-container {
+    width: 100%;
+    height: 12px;
+    background-color: #e1e5f2;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 10%;
+    background-color: #4a6cf7;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+
+/* ===== Question Box ===== */
+
+.question {
+    background-color: #f7f8ff;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    border: 1px solid #e4e7f5;
+}
+
+.question h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+
+/* ===== Hide Questions ===== */
+
+.question {
+    display: none;
+}
+
+.question.active {
+    display: block;
+}
+
+
+/* ===== Answer Options ===== */
+
+.option {
+    display: block;
+    padding: 14px;
+    margin: 10px 0;
+    font-size: 17px;
+    cursor: pointer;
+    border-radius: 8px;
+    background-color: white;
+    border: 1px solid #e1e4f0;
+    transition: 0.2s;
+}
+
+.option:hover {
+    background-color: #eef2ff;
+    border-color: #4a6cf7;
+}
+
+.option input {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+
+/* ===== Navigation Buttons ===== */
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    gap: 15px;
+}
+
+button {
+    background-color: #4a6cf7;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 17px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #3451c9;
+}
+
+
+/* ===== Previous Button ===== */
+
+.previous-button {
+    background-color: #777;
+}
+
+.previous-button:hover {
+    background-color: #555;
+}
+
+.previous-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+
+/* ===== Next Button ===== */
+
+.next-button {
+    background-color: #4a6cf7;
+}
+
+
+/* ===== Submit Button ===== */
+
+.submit-button {
+    background-color: #2196f3;
+}
+
+.submit-button:hover {
+    background-color: #1479c9;
+}
+
+
+/* ===== Submit Area ===== */
+
+.submit-area {
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+/* ===== Result Page ===== */
+
+.result-box {
+    text-align: center;
+    background-color: #f7f8ff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    border: 1px solid #e4e7f5;
+}
+
+.result-box h2 {
+    font-size: 30px;
+    margin: 0;
+    color: #4a6cf7;
+}
+
+.score {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 25px 0;
+}
+
+
+/* ===== Correct Answer Section ===== */
+
+.answers {
+    background-color: #f7f8ff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    border: 1px solid #e4e7f5;
+}
+
+.answers p {
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+
+/* ===== Links ===== */
+
+a {
+    text-decoration: none;
+}
+
+
+/* ===== Mobile Screen ===== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 25px 18px;
+    }
+
+    .container:has(.home) {
+        padding: 0;
+    }
+
+    .home {
+        padding: 35px 15px;
+    }
+
+    .home h1 {
+        font-size: 30px;
+    }
+
+    .welcome {
+        font-size: 18px;
+    }
+
+    .container h1 {
+        font-size: 28px;
+    }
+
+    .quiz-card {
+        padding: 10px;
+    }
+
+    .question {
+        padding: 18px;
+    }
+
+    .question h3 {
+        font-size: 18px;
+    }
+
+    .option {
+        font-size: 16px;
+        padding: 13px;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    button {
+        padding: 11px 18px;
+        font-size: 15px;
+    }
+
+    .result-box h2 {
+        font-size: 25px;
+    }
+}
